@@ -89,7 +89,7 @@ export default async function CaseStudyPage({ params }: Params) {
             <div className="mt-6 flex flex-wrap gap-2">
               {meta.live && (
                 <ExternalLink href={meta.live} className={buttonPrimary} newTabLabel={t.ui.newTab}>
-                  {t.ui.live}
+                  {p.liveLabel ?? t.ui.live}
                   <ArrowUpRightIcon size={16} />
                 </ExternalLink>
               )}
@@ -168,7 +168,7 @@ export default async function CaseStudyPage({ params }: Params) {
             <CsSection id="links" title={s.links}>
               <ul className="space-y-2">
                 {[
-                  ...(meta.live ? [{ label: t.ui.live, href: meta.live }] : []),
+                  ...(meta.live ? [{ label: p.liveLabel ?? t.ui.live, href: meta.live }] : []),
                   ...meta.code.map((r) => ({ label: `${t.ui.code} · ${r.label}`, href: r.href })),
                   ...(meta.apiDocs ? [{ label: t.ui.apiDocs, href: meta.apiDocs }] : []),
                 ].map((l) => (

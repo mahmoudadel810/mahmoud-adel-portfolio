@@ -253,7 +253,7 @@ function ProjectLinks({ meta, t }: { meta: ProjectMeta; t: Content }) {
       {meta.live && (
         <li>
           <ExternalLink href={meta.live} className={pill} newTabLabel={t.ui.newTab}>
-            {t.ui.live}
+            {t.projects[meta.slug].liveLabel ?? t.ui.live}
             <ArrowUpRightIcon size={14} />
           </ExternalLink>
         </li>

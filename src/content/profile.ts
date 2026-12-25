@@ -49,11 +49,8 @@ export interface ProjectMeta {
 export const projectsMeta: ProjectMeta[] = [
   {
     slug: "saknly",
-    live: "https://saknly-ruddy.vercel.app",
-    code: [
-      { label: "Client", href: "https://github.com/mahmoudadel810/Saknly-client" },
-      { label: "Server", href: "https://github.com/mahmoudadel810/Saknly-server" },
-    ],
+    live: "https://saknly.com/",
+    code: [],
     stack: [
       "Node.js",
       "Express 5",
@@ -341,6 +338,7 @@ export interface CaseStudy {
 }
 
 export interface ProjectText {
+  liveLabel?: string;
   title: string;
   oneLiner: string;
   built: string[];
@@ -569,7 +567,8 @@ const en: Content = {
   projects: {
     saknly: {
       title: "Saknly",
-      oneLiner: "Arabic-first property marketplace.",
+      liveLabel: "Visit Saknly",
+      oneLiner: "An Arabic property search platform for homebuyers, renters and students in Egypt.",
       built: [
         "Accounts with email confirmation, Google sign-in, password reset, and token revocation on logout.",
         "Listing publishing with drafts and up to 8 photos.",
@@ -631,7 +630,7 @@ const en: Content = {
   caseStudies: {
     saknly: {
       overview:
-        "Saknly is an Arabic-first property marketplace for Egypt: listings for sale, for rent and student housing. Visitors search and browse; owners publish listings that an admin reviews before they go live.",
+        "Saknly (سكنلي) helps people search for homes and student housing in Egypt. Visitors can compare prices, explore selected properties on virtual tours and ask the Arabic assistant to find listings within their budget. The team reviews submissions before publication.",
       problem:
         "A property marketplace has to be trustworthy and easy to search in Arabic: listings need review before they appear, searches need to be shareable, deleted listings must not leave orphaned photos or data behind, and visitors expect answers about real listings and prices.",
       architectureNote:
@@ -903,7 +902,8 @@ const ar: Content = {
   projects: {
     saknly: {
       title: "سكنلي (Saknly)", // review-ar
-      oneLiner: "منصة عقارات عربية أولًا.", // review-ar
+      liveLabel: "تصفّح سكنلي للعقارات",
+      oneLiner: "ابحث عن شقق للبيع والإيجار وسكن طلابي في مصر حسب المدينة والسعر والمساحة.", // review-ar
       built: [
         "حسابات مع تأكيد البريد الإلكتروني وتسجيل الدخول بـ Google واستعادة كلمة المرور وإلغاء الرموز عند تسجيل الخروج.", // review-ar
         "نشر الإعلانات مع المسودّات وما يصل إلى 8 صور.", // review-ar
@@ -965,7 +965,7 @@ const ar: Content = {
   caseStudies: {
     saknly: {
       overview:
-        "سكنلي منصة عقارات عربية أولًا في مصر: إعلانات للبيع والإيجار وسكن الطلاب. يبحث الزوّار ويتصفّحون، وينشر الملّاك إعلاناتهم التي يراجعها مسؤول قبل ظهورها.", // review-ar
+        "تساعد سكنلي (Saknly) الباحثين عن شقق للبيع أو الإيجار وسكن طلابي في مصر. يمكن للزائر مقارنة الأسعار والتجوّل افتراضيًا في عقارات مختارة وسؤال المساعد بالعربية عن خيارات تناسب ميزانيته. يراجع الفريق كل إعلان قبل نشره.", // review-ar
       problem:
         "على منصة العقارات أن تكون موثوقة وسهلة البحث بالعربية: يجب مراجعة الإعلانات قبل ظهورها، وأن تكون نتائج البحث قابلة للمشاركة، وألا يترك حذف الإعلان صورًا أو بيانات يتيمة، ويتوقّع الزوّار إجابات عن إعلانات وأسعار حقيقية.", // review-ar
       architectureNote:
