@@ -568,7 +568,7 @@ const en: Content = {
     saknly: {
       title: "Saknly",
       liveLabel: "Visit Saknly",
-      oneLiner: "An Arabic property search platform for homebuyers, renters and students in Egypt.",
+      oneLiner: "Real estate search for Egypt and Saudi Arabia. Browse Egyptian listings and explore the Saudi preview.",
       built: [
         "Accounts with email confirmation, Google sign-in, password reset, and token revocation on logout.",
         "Listing publishing with drafts and up to 8 photos.",
@@ -630,7 +630,7 @@ const en: Content = {
   caseStudies: {
     saknly: {
       overview:
-        "Saknly (سكنلي) helps people search for homes and student housing in Egypt. Visitors can compare prices, explore selected properties on virtual tours and ask the Arabic assistant to find listings within their budget. The team reviews submissions before publication.",
+        "Saknly is a property search platform for Egypt and Saudi Arabia. In Egypt, people can compare homes for sale, rentals and student housing, take virtual tours and ask the assistant in Arabic for listings within their budget. The Saudi preview uses sample listings to compare neighborhoods and prices in Riyadh, Jeddah, Dammam and Khobar.",
       problem:
         "A property marketplace has to be trustworthy and easy to search in Arabic: listings need review before they appear, searches need to be shareable, deleted listings must not leave orphaned photos or data behind, and visitors expect answers about real listings and prices.",
       architectureNote:
@@ -903,7 +903,7 @@ const ar: Content = {
     saknly: {
       title: "سكنلي (Saknly)", // review-ar
       liveLabel: "تصفّح سكنلي للعقارات",
-      oneLiner: "ابحث عن شقق للبيع والإيجار وسكن طلابي في مصر حسب المدينة والسعر والمساحة.", // review-ar
+      oneLiner: "منصة للبحث عن العقارات في مصر والسعودية. تصفّح إعلانات مصر وجرّب مقارنة نماذج العقارات السعودية.", // review-ar
       built: [
         "حسابات مع تأكيد البريد الإلكتروني وتسجيل الدخول بـ Google واستعادة كلمة المرور وإلغاء الرموز عند تسجيل الخروج.", // review-ar
         "نشر الإعلانات مع المسودّات وما يصل إلى 8 صور.", // review-ar
@@ -965,7 +965,7 @@ const ar: Content = {
   caseStudies: {
     saknly: {
       overview:
-        "تساعد سكنلي (Saknly) الباحثين عن شقق للبيع أو الإيجار وسكن طلابي في مصر. يمكن للزائر مقارنة الأسعار والتجوّل افتراضيًا في عقارات مختارة وسؤال المساعد بالعربية عن خيارات تناسب ميزانيته. يراجع الفريق كل إعلان قبل نشره.", // review-ar
+        "تتيح سكنلي (Saknly) البحث عن العقارات في مصر والسعودية. في مصر يمكنك مقارنة شقق البيع والإيجار والسكن الطلابي، والتجوّل افتراضيًا في عقارات مختارة وسؤال المساعد بالعربية. في السعودية يمكنك تجربة المقارنة بين الأحياء والأسعار باستخدام نماذج توضيحية في الرياض وجدة والدمام والخبر.", // review-ar
       problem:
         "على منصة العقارات أن تكون موثوقة وسهلة البحث بالعربية: يجب مراجعة الإعلانات قبل ظهورها، وأن تكون نتائج البحث قابلة للمشاركة، وألا يترك حذف الإعلان صورًا أو بيانات يتيمة، ويتوقّع الزوّار إجابات عن إعلانات وأسعار حقيقية.", // review-ar
       architectureNote:
